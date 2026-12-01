@@ -1,0 +1,22 @@
+{
+  "shots": [
+    {
+      "name": "1-start",
+      "description": "Starting garden view - fresh tilled soil, starting seeds",
+      "urlParams": "?shot=start&seed=12345",
+      "waitFor": 2000
+    },
+    {
+      "name": "2-play",
+      "description": "Mid-game garden with multiple plants growing",
+      "urlParams": "?shot=play&seed=12345&day=14",
+      "waitFor": 3000
+    },
+    {
+      "name": "3-end",
+      "description": "Advanced garden with rare plants and upgrades",
+      "urlParams": "?shot=end&seed=12345&day=50",
+      "waitFor": 3000
+    }
+  ]
+}

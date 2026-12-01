@@ -1,0 +1,23 @@
+{
+  "name": "garden-tales",
+  "version": "1.0.0",
+  "description": "Garden Tales - A deep, polished gardening simulation with 8 plant types, seasonal growth, 24 upgrades, pests, achievements, and save/load",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx serve.ts",
+    "build": "echo 'No build step needed - vanilla ES modules'",
+    "test": "echo 'Open http://localhost:3000 to test'",
+    "bundle": "node cli/makefun.mjs bundle --repo . --out transcripts.tar.gz"
+  },
+  "keywords": ["game", "gardening", "simulation", "makefun"],
+  "author": "haralampije1",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.7.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "canvas": "^3.2.3"
+  }
+}
